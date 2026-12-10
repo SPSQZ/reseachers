@@ -18,7 +18,7 @@
 ## 📌 Overview
 
 **ResearchMind** is an end-to-end autonomous research assistant that investigates complex topics by orchestrating specialized AI agents. Rather than relying on a single prompt that may hallucinate or produce surface-level answers, ResearchMind divides the research lifecycle across specialized roles: finding trusted sources, scraping deep web content, synthesizing structured reports, and applying adversarial critique.
-
+https://reseachers.onrender.com/
 ### Key Capabilities
 - 🌐 **Targeted Web Retrieval:** Queries live web intelligence using the Tavily Search API.
 - 📑 **Deep Page Extraction:** Automated scraper extracts high-density text while stripping boilerplate (scripts, ads, nav elements).
