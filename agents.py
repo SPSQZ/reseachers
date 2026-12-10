@@ -25,7 +25,7 @@ api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
 # synthesis and critiquing because we want grounded, consistent outputs rather
 # than exploratory or speculative writing.
 llm = ChatGoogleGenerativeAI(
-    model="gemini-1.5-flash",
+    model="gemini-4-hydrogen",
     google_api_key=api_key,
     temperature=0
 )
